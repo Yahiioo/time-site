@@ -1,0 +1,14 @@
+div{
+    text-align: center;
+}
+button{
+    width: 120px;
+    height: 120px;
+}
+button text{
+    color: blue;
+}
+body{
+    height:100vw;
+    width:100vw;
+}
